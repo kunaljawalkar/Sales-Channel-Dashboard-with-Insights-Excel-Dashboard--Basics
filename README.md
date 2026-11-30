@@ -1,4 +1,5 @@
-# Sales-Channel-Dashboard-with-Insights-Excel-Dashboard--Basics
-<img width="1878" height="742" alt="dashboard screenshot" src="https://github.com/user-attachments/assets/6652b0e0-aeee-40ae-a566-2ff276541a05" />
+# Sales-Channel-Dashboard-with-Insights-Excel-Automated-Basics
 
-This excel sales Channel dashboard with automation is Salesman Insights project, visualization of daily sale, revenue, GP, daily sale and other insights for automotive dealer and helpful sales manager for deep figures with automation sheet and its business operations in easy and simple way of understanding Spare part .
+<img width="1878" height="742" alt="Dashboard Sales GH" src="https://github.com/user-attachments/assets/e89b4e80-27f9-4874-bd6c-a61d7066422f" />
+
+This excel sales Channel dashboard with Salesman Insights, visualization of daily sale, revenue, GP, daily sale and other insights for automotive dealer along with slider connected and helpful sales manager for deep figures with automation sheet and its business operations in easy and simple way of understanding Spare part .
