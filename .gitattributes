@@ -1,0 +1,13 @@
+Excel-Projects/
+│
+├── Sales-Dashboard/
+│   ├── Sales_Dashboard.xlsx
+│   └── README.md
+│
+├── Data-Cleaning/
+│   ├── Customer_Data.xlsx
+│   └── README.md
+│
+└── Pivot-Table-Analysis/
+    ├── Analysis.xlsx
+    └── README.md
